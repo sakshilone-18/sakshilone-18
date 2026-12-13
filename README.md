@@ -1,16 +1,35 @@
-## Hi there 👋
+Hi, I'm a Python Developer in Progress! 👋
 
-<!--
-**sakshilone-18/sakshilone-18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BSc Computer Science Student
 
-Here are some ideas to get you started:
+💻 Aspiring Python Backend Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+About Me
+
+- 🌱 Currently learning Python and Advanced Python.
+- 🐍 Learning Flask and SQL.
+- 🌐 Exploring HTML and CSS.
+- 🚀 Building my Student Management System project.
+- 🎯 My goal is to become a Software Developer.
+
+My Skills
+
+- Python
+- Flask
+- SQL
+- HTML
+- CSS
+- Git & GitHub (Learning)
+
+My Goals
+
+- Improve my coding skills.
+- Build real-world projects.
+- Learn Python Full Stack Development.
+- Get my first IT job.
+
+Connect With Me
+
+- GitHub: My GitHub Profile
+
+✨ Thank you for visiting my profile!
